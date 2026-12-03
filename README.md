@@ -1,26 +1,19 @@
-# Smart-Parking-Management-System
+# Smart Parking Management System
 
-
-A C++ application built in Visual Studio 2022 designed to streamline parking lot operations, track slot availability in real time, and automate vehicle check-ins, check-outs, and billing.
+A C++ console application developed in Microsoft Visual Studio 2022 to automate parking lot operations, monitor real-time slot availability, and handle vehicle check-ins, check-outs, and fee calculations.
 
 ## Features
-* **Vehicle Entry & Exit:** Register incoming vehicles (car, bike, truck, etc.) and process exits smoothly.
-* **Slot Allocation:** Automatically assigns available parking spaces and tracks real-time capacity.
-* **Automated Fee Calculation:** Computes parking charges based on vehicle type and duration parked.
-* **Search & Records:** Look up parked vehicles by license plate/ID and view parking history or revenue reports.
-* **Persistent Storage:** *(Optional — keep if used)* Saves parking logs and vehicle records using file handling.
+* **Vehicle Entry & Exit:** Register incoming vehicles and process vehicle departures smoothly.
+* **Parking Slot Management:** Track available and occupied parking slots in real time.
+* **Automated Billing:** Calculate parking fees based on vehicle type and duration parked.
+* **Vehicle Search & Records:** Look up parked vehicles and view parking logs or revenue summaries.
 
-## Tech Stack
+## Built With
 * **Language:** C++
-* **IDE:** Microsoft Visual Studio 2022 (`.sln` / `.vcxproj`)
+* **IDE:** Microsoft Visual Studio 2022
 * **Platform:** Windows (x64 / x86)
 
-## Getting Started
-
-### Prerequisites
-* [Microsoft Visual Studio](https://visualstudio.microsoft.com/) (v17 / 2022 or newer) with the **Desktop development with C++** workload installed.
-
-### Installation & Running
-1. **Clone the repository:**
+## How to Run
+1. **Clone or download** this repository:
    ```bash
    git clone [https://github.com/FatinMuqadas/Smart-Parking-Management-System.git](https://github.com/FatinMuqadas/Smart-Parking-Management-System.git)
